@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1760582570 source:d:\traffic_signal_simulation\traffic signal\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"lane.h"
+	"queue.h"
+	"stack.h"
+	"utils.h"
+
+1760582570 d:\traffic_signal_simulation\traffic signal\lane.h
+	"queue.h"
+
+1760582569 d:\traffic_signal_simulation\traffic signal\queue.h
+
+1760582570 d:\traffic_signal_simulation\traffic signal\stack.h
+
+1760582570 d:\traffic_signal_simulation\traffic signal\utils.h
+	"lane.h"
+	"stack.h"
+
